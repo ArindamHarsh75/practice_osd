@@ -4,3 +4,6 @@ i have created a blank repository using these commands
 mkdir practice_osd    //creates blank folder
 cd practice_osd       //changes the directory so that every cmd prompt occurs inside this folder
 git init	      //makes it a repository
+
+
+doing commits
