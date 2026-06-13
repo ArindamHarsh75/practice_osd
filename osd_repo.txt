@@ -7,3 +7,4 @@ git init	      //makes it a repository
 
 
 doing commits
+done 2nd commit now testing for 3rd
